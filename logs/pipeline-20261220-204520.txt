@@ -1,0 +1,53 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261220204520
+Username: LAPTOP-QHMN9BTP\ASUS
+RunAs User: LAPTOP-QHMN9BTP\ASUS
+Configuration Name: 
+Machine: LAPTOP-QHMN9BTP (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 13928
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is .\logs\pipeline-20261220-204520.txt
+Testing commit 149357ef2bdc61215d1bda3a1d91b965ff8498a8
+
+Restore succeeded with 1 warning(s) in 0.3s
+    C:\Users\ASUS\AppData\Local\Temp\scm-4221-20261220-204520\source\OrderService\OrderService.csproj : warning NU1903:
+Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-
+jhxf-6qff-p2jg
+  InventoryService net11.0 succeeded (2.0s) → InventoryService\bin\Debug\net11.0\InventoryService.dll
+  OrderService net11.0 succeeded with 1 warning(s) (2.8s) → OrderService\bin\Debug\net11.0\OrderService.dll
+    C:\Users\ASUS\AppData\Local\Temp\scm-4221-20261220-204520\source\OrderService\OrderService.csproj : warning NU1903:
+Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-
+jhxf-6qff-p2jg
+
+Build succeeded with 2 warning(s) in 3.3s
+Initial capacity: 4241
+PASS: Retail minimum rule
+PASS: Rejected order leaves inventory unchanged
+PASS: Create and read
+PASS: Update
+PASS: Cancellation restores inventory
+All functional tests passed.
+ => => naming to docker.io/library/order-4221:149357ef2bdc                                                         0.0s
+ => => unpacking to docker.io/library/order-4221:149357ef2bdc                                                      0.0s
+
+
+
+
+
+
+
+Pipeline completed successfully.
+**********************
+Windows PowerShell transcript end
+End time: 20261220204633
+**********************
