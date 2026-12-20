@@ -1,0 +1,4 @@
+﻿PASS: SOAP response
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/"><s:Body><GetAvailableUnitsResponse xmlns="http://tempuri.org/"><GetAvailableUnitsResult>4241</GetAvailableUnitsResult></GetAvailableUnitsResponse></s:Body></s:Envelope>
+PASS: Invalid resource returned HTTP 500
+s:ClientResource not found.
