@@ -1,0 +1,36 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261220201950
+Username: LAPTOP-QHMN9BTP\ASUS
+RunAs User: LAPTOP-QHMN9BTP\ASUS
+Configuration Name: 
+Machine: LAPTOP-QHMN9BTP (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 456
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is .\logs\pipeline-20261220-201950.txt
+Testing commit bc2688f21883e598eeb801f3e82efbb00758bb49
+
+
+
+
+
+
+
+
+
+
+
+Pipeline completed successfully.
+**********************
+Windows PowerShell transcript end
+End time: 20261220202104
+**********************
