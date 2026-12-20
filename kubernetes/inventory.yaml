@@ -1,0 +1,33 @@
+﻿apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: inventory
+  namespace: scm-4221
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: inventory
+  template:
+    metadata:
+      labels:
+        app: inventory
+    spec:
+      containers:
+        - name: inventory
+          image: inventory-4221:v1
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 5102
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: inventory
+  namespace: scm-4221
+spec:
+  selector:
+    app: inventory
+  ports:
+    - port: 5102
+      targetPort: 5102

@@ -1,0 +1,36 @@
+﻿apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: order
+  namespace: scm-4221
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: order
+  template:
+    metadata:
+      labels:
+        app: order
+    spec:
+      containers:
+        - name: order
+          image: order-4221:v1
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8080
+          env:
+            - name: InventoryAddress
+              value: "http://inventory:5102"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: order
+  namespace: scm-4221
+spec:
+  selector:
+    app: order
+  ports:
+    - port: 8080
+      targetPort: 8080
